@@ -5,19 +5,14 @@ READ is being developed by a core team consisting of Stefan Baums (Munich), Andr
 The following screenshots (courtesy of Andrea Schlosser) illustrate some of the functionality of READ.
 
 Linking images to texts:
-![](https://camo.githubusercontent.com/ae108e634859c343b0075701699e2faa6559a357/687474703a2f2f3133302e3232332e32392e3138342f73637265656e73686f74732f726561645f696d6167655f6c696e6b696e672e706e67)
-
-Image-text linking
+![Image-text linking](https://camo.githubusercontent.com/ae108e634859c343b0075701699e2faa6559a357/687474703a2f2f3133302e3232332e32392e3138342f73637265656e73686f74732f726561645f696d6167655f6c696e6b696e672e706e67)
 
 Linking texts to translations:
-
-Text-text linking
+![Text-text linking](https://camo.githubusercontent.com/ec64990f7a46cd998263702e0f99726c356bc662/687474703a2f2f3133302e3232332e32392e3138342f73637265656e73686f74732f726561645f746578745f6c696e6b696e672e706e67)
 
 Creating glossaries for texts:
+![Glossary](https://camo.githubusercontent.com/33fea00ee7798f0d7468917333df6fd615f088d4/687474703a2f2f3133302e3232332e32392e3138342f73637265656e73686f74732f726561645f676c6f73736172792e706e67)
 
-Glossary
-
-Creating paleographic tables:
-
-Paleography
+Creating paleography tables:
+![Paleography](https://camo.githubusercontent.com/1e0388a431e52be194e2d10e952a25fa74e01203/687474703a2f2f3133302e3232332e32392e3138342f73637265656e73686f74732f726561645f70616c656f6772617068792e706e67)
 
