@@ -8,6 +8,9 @@ Semi-automated workflows are designed to accelerate the preparation of text edit
 The following diagram shows the primary workflow for editing with READ:
 ![READ workflow diagram](https://github.com/readsoftware/dependencies/blob/master/wiki_images/Workflow.png)
 
+The following diagram shows the core linking model for READ:
+![Linking model](https://github.com/readsoftware/dependencies/blob/master/wiki_images/LinkingModel.png)
+
 The following screenshots illustrate some of the functionality of READ.
 
 Linking images to texts:
