@@ -41,7 +41,7 @@ Linking multiple baselines to an edition:
 READ is being developed by a core team consisting of Stefan Baums (Munich), Andrew Glass (Seattle), Ian McCrabb (Sydney) and Stephen White (Venice) with contribution from Andrea Schlosser (Munich). READ development has received generous funding from the [Bavarian Academy of Sciences and Humanities](https://www.en.gandhara.indologie.uni-muenchen.de/index.html), the [Prakaś Foundation](http://www.prakas.org), the [University of Lausanne](http://www.unil.ch/slas/home.html), the [University of Washington](http://ebmp.org) and the [University of Sydney](http://sydney.edu.au/arts/research/read). READ is open‐source software under the terms of the GNU General Public License version 3.
 
 ## Contact:
-[Stefan Baums](mailto:baums@lmu.de)
-[Andrew Glass](mailto:asg@uw.edu)
-[Ian McCrabb](mailto:ian@prakas.org)
+[Stefan Baums](mailto:baums@lmu.de),
+[Andrew Glass](mailto:asg@uw.edu),
+[Ian McCrabb](mailto:ian@prakas.org),
 [Stephen White](mailto:stephenawhite57@gmail.com)
