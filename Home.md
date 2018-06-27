@@ -5,6 +5,9 @@ The defining innovation is an atomized data structure that represents a text usi
 READ provides facilities for linking images of an inscribed object with transcriptions, for handling multiple transcriptions of the same object in parallel, for linking original-language texts with translations, and for producing glossaries and paleographic charts.  The initial focus of READ development has been on supporting documents in South Asian writing systems, but the software is intended to be general and useable for documents from other scribal traditions. READ can be used offline on a scholar’s personal computer, or it can be installed on a server in a multi‐user setup. It uses PostgreSQL for storage, HTML/PHP/JavaScript for display and interaction and TEI P5 XML for export and import, allowing for integration of READ with existing TEI-based workflows.
 Semi-automated workflows are designed to accelerate the preparation of text editions.
 
+The following diagram shows the primary workflow for editing with READ:
+![READ workflow diagram](https://github.com/readsoftware/dependencies/blob/master/wiki_images/Workflow.png)
+
 The following screenshots (courtesy of Andrea Schlosser) illustrate some of the functionality of READ.
 
 Linking images to texts:
