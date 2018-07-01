@@ -1,13 +1,13 @@
 # Introduction
 The Research Environment for Ancient Documents (READ) is an open‐source software system for epigraphic and manuscript research. READ supports the transcription and analysis of ancient documents and the preparation of scholarly editions and studies. Its defining characteristic is an atomized data structure that represents a text on the basis of its smallest orthographic units (as opposed to lines or words as base units). This structure reduces data duplication and solves the problem of overlapping hierarchies while supporting higher‐level textual analysis ranging from physical to more interpretive aspects.
 
-READ provides facilities for linking images of an inscribed object with transcriptions, for handling multiple transcriptions of the same object in parallel, for linking original‐language texts with translations, and for producing glossaries and paleographic charts. The initial focus of READ development has been on supporting documents in South Asian writing systems, but the software is intended to be general and useable for documents from other writing traditions. READ can be used offline on a scholar’s personal computer, or it can be installed on a server in a multi‐user setup. It uses PostgreSQL for storage, HTML/PHP/JavaScript for display and interaction and TEI P5 XML for export and import, allowing for integration of READ with existing TEI-based workflows. Semi-automated workflows support the preparation of text editions and studies.
+READ provides semi‐automated facilities for linking images of an inscribed object with transcriptions, for handling multiple transcriptions of the same object in parallel, for linking original‐language texts with translations, and for producing glossaries and paleographic charts. The initial focus of READ development has been on supporting documents in South Asian writing systems, but the software is intended to be general and useable for documents from all writing traditions. READ can be used offline on a scholar’s personal computer, or it can be installed on a server in a multi‐user setup. It uses PostgreSQL for storage, HTML/PHP/JavaScript for display and interaction, and TEI P5 XML for export and import, allowing for integration of READ with existing TEI-based workflows.
 
-# Workflow Model
-The primary workflow when editing with READ:
+# READ Model
+Primary workflow when using READ:
 ![READ workflow diagram](https://github.com/readsoftware/dependencies/blob/master/wiki_images/Workflow.png)
 
-The core entity model for READ:
+Core entity model of READ:
 ![Linking model](https://github.com/readsoftware/dependencies/blob/master/wiki_images/LinkingModel.png)
 
 # READ Features
